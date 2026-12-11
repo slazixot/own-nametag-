@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "owntag",
+  "version": "${version}",
+  "name": "Own Name Tag",
+  "description": "Shows your own name tag (including any server-added icon) when you are in third person (F5).",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["owntag.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21"
+  }
+}
